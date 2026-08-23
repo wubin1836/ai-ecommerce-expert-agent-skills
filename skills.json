@@ -1,0 +1,702 @@
+[
+  {
+    "name": "ai-ecommerce-expert-1688-ecommerce-content",
+    "display_name": "AI电商专家｜1688 批发电商 图片视频全内容",
+    "description": "AI电商专家｜1688 批发电商 图片视频全内容，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“1688 批发电商 图片视频全内容”场景。帮助1688 批发电商 商家、运营、设计、投放与代运营团队通过 IMIVA MCP 完成“1688 批发电商 图片视频全内容”：围绕 1688 批发电商 的上架、种草、投放与转化目标生成商品图片、详情内容和视频素材。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于1688、阿里巴巴批发、源头工厂、工厂商家、批发商品图等搜索与生产需求；自动调用真实 MCP 工具 create_product_main_image_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-aliexpress-ecommerce-content",
+    "display_name": "AI电商专家｜AliExpress 速卖通 图片视频全内容",
+    "description": "AI电商专家｜AliExpress 速卖通 图片视频全内容，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“AliExpress 速卖通 图片视频全内容”场景。帮助AliExpress 速卖通 商家、运营、设计、投放与代运营团队通过 IMIVA MCP 完成“AliExpress 速卖通 图片视频全内容”：围绕 AliExpress 速卖通 的上架、种草、投放与转化目标生成商品图片、详情内容和视频素材。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于AliExpress、速卖通、跨境商品图、Listing、品牌出海等搜索与生产需求；自动调用真实 MCP 工具 create_product_main_image_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-amazon-a-plus-ecommerce-content",
+    "display_name": "AI电商专家｜Amazon A+ 页面 图片视频全内容",
+    "description": "AI电商专家｜Amazon A+ 页面 图片视频全内容，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“Amazon A+ 页面 图片视频全内容”场景。帮助Amazon A+ 页面 商家、运营、设计、投放与代运营团队通过 IMIVA MCP 完成“Amazon A+ 页面 图片视频全内容”：围绕 Amazon A+ 页面 的上架、种草、投放与转化目标生成商品图片、详情内容和视频素材。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于Amazon A+、A+ Content、品牌故事、PDP、Listing、亚马逊卖家等搜索与生产需求；自动调用真实 MCP 工具 create_detail_page_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-amazon-ecommerce-content",
+    "display_name": "AI电商专家｜Amazon 亚马逊 图片视频全内容",
+    "description": "AI电商专家｜Amazon 亚马逊 图片视频全内容，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“Amazon 亚马逊 图片视频全内容”场景。帮助Amazon 亚马逊 商家、运营、设计、投放与代运营团队通过 IMIVA MCP 完成“Amazon 亚马逊 图片视频全内容”：围绕 Amazon 亚马逊 的上架、种草、投放与转化目标生成商品图片、详情内容和视频素材。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于Amazon、亚马逊、Listing Images、PDP、Seller Central、Amazon Ads等搜索与生产需求；自动调用真实 MCP 工具 create_product_main_image_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-apparel-fashion-ecommerce-content",
+    "display_name": "AI电商专家｜服装时尚电商图片视频",
+    "description": "AI电商专家｜服装时尚电商图片视频，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“服装时尚电商图片视频”场景。帮助服装时尚品牌、商家、运营、设计、投放和内容团队通过 IMIVA MCP 完成“服装时尚电商图片视频”：围绕服装时尚商品的真实结构、材质、卖点和使用场景生成可上架与投放的图片视频内容。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于服装、女装、男装、穿搭、AI模特、试穿、面料等搜索与生产需求；自动调用真实 MCP 工具 create_product_main_image_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-audio-reference-video",
+    "display_name": "AI电商专家｜音频参考生成视频",
+    "description": "AI电商专家｜音频参考生成视频，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“音频参考生成视频”场景。帮助视频剪辑、广告制作、电商运营、品牌内容、带货与种草团队通过 IMIVA MCP 完成“音频参考生成视频”：加入参考音频控制商品视频的节奏、氛围和声音方向。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于音频生视频、音乐参考、节奏视频、商品视频、Audio to Video等搜索与生产需求；自动调用真实 MCP 工具 create_video_generation_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商视频, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-batch-sku-color-unification",
+    "display_name": "AI电商专家｜多图统一商品颜色",
+    "description": "AI电商专家｜多图统一商品颜色，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“多图统一商品颜色”场景。帮助电商美工、商品摄影、运营、品牌视觉与广告团队通过 IMIVA MCP 完成“多图统一商品颜色”：把多张不同角度商品图统一成同一目标颜色，保持系列视觉一致。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于多图同色、SKU统一、批量换色、颜色一致性、商品修图等搜索与生产需求；自动调用真实 MCP 工具 create_color_change_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-batch-sku-content-production",
+    "display_name": "AI电商专家｜批量 SKU 内容生产",
+    "description": "AI电商专家｜批量 SKU 内容生产，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“批量 SKU 内容生产”场景。帮助服饰、美妆、家居、3C 等多 SKU 商家与供应链团队通过 IMIVA MCP 完成“批量 SKU 内容生产”：用参考视觉批量迁移到多个 SKU，降低系列商品逐张设计的时间。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于批量SKU、批量商品图、系列商品、批量上新、自动化出图、视觉迁移等搜索与生产需求；自动调用真实 MCP 工具 create_visual_migration_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-batch-video-variations",
+    "display_name": "AI电商专家｜批量商品视频变体",
+    "description": "AI电商专家｜批量商品视频变体，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“批量商品视频变体”场景。帮助视频剪辑、广告制作、电商运营、品牌内容、带货与种草团队通过 IMIVA MCP 完成“批量商品视频变体”：单次最多规划 12 个视频版本，用于创意测试、渠道适配与多 SKU 内容。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于批量视频、12个视频、A/B测试、多版本、广告素材、批量生成等搜索与生产需求；自动调用真实 MCP 工具 create_video_generation_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商视频, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-beauty-skincare-ecommerce-content",
+    "display_name": "AI电商专家｜美妆护肤电商图片视频",
+    "description": "AI电商专家｜美妆护肤电商图片视频，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“美妆护肤电商图片视频”场景。帮助美妆护肤品牌、商家、运营、设计、投放和内容团队通过 IMIVA MCP 完成“美妆护肤电商图片视频”：围绕美妆护肤商品的真实结构、材质、卖点和使用场景生成可上架与投放的图片视频内容。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于美妆、护肤、彩妆、种草、成分、质地、达人内容等搜索与生产需求；自动调用真实 MCP 工具 create_koc_note_package_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-bestseller-main-image",
+    "display_name": "AI电商专家｜爆款主图复刻与改造",
+    "description": "AI电商专家｜爆款主图复刻与改造，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“爆款主图复刻与改造”场景。帮助电商美工、商品摄影、运营、品牌视觉与广告团队通过 IMIVA MCP 完成“爆款主图复刻与改造”：参考高表现主图的构图、光线和节奏，为自己的商品生成原创版本。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于爆款主图、主图复刻、同款主图、竞品主图、测图等搜索与生产需求；自动调用真实 MCP 工具 create_visual_migration_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-brand-content-consistency",
+    "display_name": "AI电商专家｜品牌电商视觉一致性",
+    "description": "AI电商专家｜品牌电商视觉一致性，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“品牌电商视觉一致性”场景。帮助品牌视觉、创意总监、电商设计与多渠道内容团队通过 IMIVA MCP 完成“品牌电商视觉一致性”：以品牌参考图统一多个商品的构图、光线、配色和视觉节奏，同时保留商品事实。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于品牌一致性、视觉统一、风格迁移、品牌资产、电商视觉、商品图规范等搜索与生产需求；自动调用真实 MCP 工具 create_visual_migration_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-campaign-kv-style-migration",
+    "display_name": "AI电商专家｜品牌 Campaign KV 风格迁移",
+    "description": "AI电商专家｜品牌 Campaign KV 风格迁移，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“品牌 Campaign KV 风格迁移”场景。帮助电商设计、品牌市场、广告投放、代运营与内容团队通过 IMIVA MCP 完成“品牌 Campaign KV 风格迁移”：把已授权的品牌 KV 视觉语言迁移到新品或多 SKU Campaign 素材。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于Campaign KV、品牌主视觉、风格迁移、新品KV、广告视觉等搜索与生产需求；自动调用真实 MCP 工具 create_visual_migration_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-chinese-text-ad-poster",
+    "display_name": "AI电商专家｜中文文字广告图",
+    "description": "AI电商专家｜中文文字广告图，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“中文文字广告图”场景。帮助电商设计、品牌市场、广告投放、代运营与内容团队通过 IMIVA MCP 完成“中文文字广告图”：围绕指定中文标题、卖点与行动提示制作商业广告图，并要求交付前复核文字。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于中文海报、中文文字、生图文字、广告图、营销图、KV等搜索与生产需求；自动调用真实 MCP 工具 create_smart_refine_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-competitor-composition-rebuild",
+    "display_name": "AI电商专家｜竞品构图参考重制",
+    "description": "AI电商专家｜竞品构图参考重制，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“竞品构图参考重制”场景。帮助电商设计、品牌市场、广告投放、代运营与内容团队通过 IMIVA MCP 完成“竞品构图参考重制”：学习公开竞品素材的构图逻辑与信息层级，不复制商标、人物身份或受保护表达。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于竞品图、竞品构图、视觉拆解、同类素材、原创重制等搜索与生产需求；自动调用真实 MCP 工具 create_visual_migration_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-consumer-electronics-ecommerce-content",
+    "display_name": "AI电商专家｜3C 数码电商图片视频",
+    "description": "AI电商专家｜3C 数码电商图片视频，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“3C 数码电商图片视频”场景。帮助3C 数码品牌、商家、运营、设计、投放和内容团队通过 IMIVA MCP 完成“3C 数码电商图片视频”：围绕3C 数码商品的真实结构、材质、卖点和使用场景生成可上架与投放的图片视频内容。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于3C、数码、家电、结构图、参数图、科技感、产品演示等搜索与生产需求；自动调用真实 MCP 工具 create_detail_page_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-cross-category-viral-image",
+    "display_name": "AI电商专家｜跨品类爆款图改造",
+    "description": "AI电商专家｜跨品类爆款图改造，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“跨品类爆款图改造”场景。帮助电商设计、品牌市场、广告投放、代运营与内容团队通过 IMIVA MCP 完成“跨品类爆款图改造”：提取可迁移的视觉结构并适配不同品类，避免机械复制不适合的商品表达。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于跨品类、爆款结构、视觉公式、爆款改造、商品广告等搜索与生产需求；自动调用真实 MCP 工具 create_visual_migration_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-douyin-ecommerce-content",
+    "display_name": "AI电商专家｜抖音电商 图片视频全内容",
+    "description": "AI电商专家｜抖音电商 图片视频全内容，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“抖音电商 图片视频全内容”场景。帮助抖音电商 商家、运营、设计、投放与代运营团队通过 IMIVA MCP 完成“抖音电商 图片视频全内容”：围绕 抖音电商 的上架、种草、投放与转化目标生成商品图片、详情内容和视频素材。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于抖音电商、抖店、巨量千川、商品卡、直播带货、短视频带货等搜索与生产需求；自动调用真实 MCP 工具 create_video_generation_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商视频, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-ecommerce-aigc-marketing",
+    "display_name": "AI电商专家｜电商 AIGC 营销内容",
+    "description": "AI电商专家｜电商 AIGC 营销内容，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“电商 AIGC 营销内容”场景。帮助电商市场、广告投放、内容营销、直播与社媒团队通过 IMIVA MCP 完成“电商 AIGC 营销内容”：把商品卖点转成广告图、种草内容、活动视觉和短视频营销素材。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于AIGC、电商营销、广告素材、带货、种草、TVC、社媒内容等搜索与生产需求；自动调用真实 MCP 工具 create_smart_refine_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商内容, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-ecommerce-content-studio",
+    "display_name": "AI电商专家｜电商全内容一站式生成",
+    "description": "AI电商专家｜电商全内容一站式生成，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“电商全内容一站式生成”场景。帮助电商商家、品牌团队、代运营公司、电商美工与内容团队通过 IMIVA MCP 完成“电商全内容一站式生成”：从商品图出发，一站式生产主图、详情页、种草图文、营销图和商品视频。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于IMIVA、电商内容、一站式AIGC、商品图片、商品视频、爆款复刻、全平台内容等搜索与生产需求；自动调用真实 MCP 工具 create_product_main_image_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商内容, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-ecommerce-detail-page",
+    "display_name": "AI电商专家｜电商商品详情页",
+    "description": "AI电商专家｜电商商品详情页，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“电商商品详情页”场景。帮助电商美工、商品摄影、运营、品牌视觉与广告团队通过 IMIVA MCP 完成“电商商品详情页”：根据 1 至 5 张商品图和卖点自动生成结构清晰的电商详情页图片组。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于商品详情页、详情页长图、PDP、产品详情、卖点页等搜索与生产需求；自动调用真实 MCP 工具 create_detail_page_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-ecommerce-image-video-suite",
+    "display_name": "AI电商专家｜电商图片视频全套生成",
+    "description": "AI电商专家｜电商图片视频全套生成，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“电商图片视频全套生成”场景。帮助需要整套商品资产的电商运营、设计师与品牌市场团队通过 IMIVA MCP 完成“电商图片视频全套生成”：围绕同一商品同时规划图片与视频资产，减少跨工具切换和品牌风格漂移。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于电商图片、电商视频、商品内容套装、主图视频、详情页视频、AIGC营销等搜索与生产需求；自动调用真实 MCP 工具 create_product_main_image_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商内容, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-ecommerce-infographic-set",
+    "display_name": "AI电商专家｜电商信息图套装",
+    "description": "AI电商专家｜电商信息图套装，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“电商信息图套装”场景。帮助电商美工、商品摄影、运营、品牌视觉与广告团队通过 IMIVA MCP 完成“电商信息图套装”：生成尺寸、材质、结构、对比和使用步骤等电商信息图。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于商品信息图、尺寸图、结构图、参数图、使用步骤、对比图等搜索与生产需求；自动调用真实 MCP 工具 create_detail_page_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-ecommerce-main-image",
+    "display_name": "AI电商专家｜电商商品主图生成",
+    "description": "AI电商专家｜电商商品主图生成，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“电商商品主图生成”场景。帮助电商美工、商品摄影、运营、品牌视觉与广告团队通过 IMIVA MCP 完成“电商商品主图生成”：根据商品图、类目、卖点和使用场景策划并生成一组商品主图。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于电商主图、商品首图、SKU图、Hero Image、Listing Image等搜索与生产需求；自动调用真实 MCP 工具 create_product_main_image_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-ecommerce-text-to-video",
+    "display_name": "AI电商专家｜电商文生视频",
+    "description": "AI电商专家｜电商文生视频，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“电商文生视频”场景。帮助视频剪辑、广告制作、电商运营、品牌内容、带货与种草团队通过 IMIVA MCP 完成“电商文生视频”：从脚本和商品卖点生成商业短视频，无需预先准备参考素材。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于文生视频、电商视频、AI视频、商品广告、T2V等搜索与生产需求；自动调用真实 MCP 工具 create_video_generation_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商视频, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-etsy-ecommerce-content",
+    "display_name": "AI电商专家｜Etsy 图片视频全内容",
+    "description": "AI电商专家｜Etsy 图片视频全内容，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“Etsy 图片视频全内容”场景。帮助Etsy 商家、运营、设计、投放与代运营团队通过 IMIVA MCP 完成“Etsy 图片视频全内容”：围绕 Etsy 的上架、种草、投放与转化目标生成商品图片、详情内容和视频素材。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于Etsy、手作电商、商品摄影、Listing、生活方式图片等搜索与生产需求；自动调用真实 MCP 工具 create_product_main_image_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-first-last-frame-video",
+    "display_name": "AI电商专家｜首尾帧商品视频",
+    "description": "AI电商专家｜首尾帧商品视频，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“首尾帧商品视频”场景。帮助视频剪辑、广告制作、电商运营、品牌内容、带货与种草团队通过 IMIVA MCP 完成“首尾帧商品视频”：用首帧和尾帧锁定视频起止画面，生成连贯的商品转场或演示。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于首尾帧视频、首帧尾帧、关键帧、转场视频、商品动画等搜索与生产需求；自动调用真实 MCP 工具 create_video_generation_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商视频, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-food-beverage-ecommerce-content",
+    "display_name": "AI电商专家｜食品饮料电商图片视频",
+    "description": "AI电商专家｜食品饮料电商图片视频，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“食品饮料电商图片视频”场景。帮助食品饮料品牌、商家、运营、设计、投放和内容团队通过 IMIVA MCP 完成“食品饮料电商图片视频”：围绕食品饮料商品的真实结构、材质、卖点和使用场景生成可上架与投放的图片视频内容。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于食品、饮料、零食、美食摄影、包装、口感、餐饮等搜索与生产需求；自动调用真实 MCP 工具 create_smart_refine_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-gpt-image-2-ecommerce-image",
+    "display_name": "AI电商专家｜GPT Image 2 电商图片",
+    "description": "AI电商专家｜GPT Image 2 电商图片，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“GPT Image 2 电商图片”场景。帮助电商设计、商品摄影、品牌视觉、广告和社媒内容团队通过 IMIVA MCP 完成“GPT Image 2 电商图片”：使用 GPT Image 2 电商图片 完成商品精修、场景重构、广告视觉与参考图编辑。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于GPT Image 2、OpenAI图片、中文文字、电商主图、商品详情页、图片编辑等搜索与生产需求；自动调用真实 MCP 工具 create_smart_refine_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-home-furniture-ecommerce-content",
+    "display_name": "AI电商专家｜家居家具电商图片视频",
+    "description": "AI电商专家｜家居家具电商图片视频，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“家居家具电商图片视频”场景。帮助家居家具品牌、商家、运营、设计、投放和内容团队通过 IMIVA MCP 完成“家居家具电商图片视频”：围绕家居家具商品的真实结构、材质、卖点和使用场景生成可上架与投放的图片视频内容。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于家居、家具、家装、空间场景、尺寸图、生活方式等搜索与生产需求；自动调用真实 MCP 工具 create_product_main_image_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-horizontal-16-9-tvc",
+    "display_name": "AI电商专家｜16:9 电商 TVC 广告",
+    "description": "AI电商专家｜16:9 电商 TVC 广告，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“16:9 电商 TVC 广告”场景。帮助视频剪辑、广告制作、电商运营、品牌内容、带货与种草团队通过 IMIVA MCP 完成“16:9 电商 TVC 广告”：生成适合品牌官网、会场、YouTube 和横屏广告位的商业视频。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于16:9视频、TVC广告、品牌片、横屏视频、YouTube广告等搜索与生产需求；自动调用真实 MCP 工具 create_video_generation_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商视频, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-influencer-ugc-product-image",
+    "display_name": "AI电商专家｜达人 UGC 商品图",
+    "description": "AI电商专家｜达人 UGC 商品图，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“达人 UGC 商品图”场景。帮助小红书运营、KOC/KOL 团队、品牌内容、电商商家与社媒运营通过 IMIVA MCP 完成“达人 UGC 商品图”：生成自然抓拍、真实使用、弱广告感的达人与用户内容视觉。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于UGC商品图、达人素材、网红种草、用户内容、社交证明等搜索与生产需求；自动调用真实 MCP 工具 create_koc_collage_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-instagram-ecommerce-content",
+    "display_name": "AI电商专家｜Instagram INS 电商 图片视频全内容",
+    "description": "AI电商专家｜Instagram INS 电商 图片视频全内容，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“Instagram INS 电商 图片视频全内容”场景。帮助Instagram INS 电商 商家、运营、设计、投放与代运营团队通过 IMIVA MCP 完成“Instagram INS 电商 图片视频全内容”：围绕 Instagram INS 电商 的上架、种草、投放与转化目标生成商品图片、详情内容和视频素材。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于Instagram、INS、Instagram Shop、Reels、Stories、Meta Ads等搜索与生产需求；自动调用真实 MCP 工具 create_koc_note_package_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-jd-ecommerce-content",
+    "display_name": "AI电商专家｜京东 图片视频全内容",
+    "description": "AI电商专家｜京东 图片视频全内容，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“京东 图片视频全内容”场景。帮助京东 商家、运营、设计、投放与代运营团队通过 IMIVA MCP 完成“京东 图片视频全内容”：围绕 京东 的上架、种草、投放与转化目标生成商品图片、详情内容和视频素材。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于京东主图、京东详情页、京准通、京东快车、京东商家等搜索与生产需求；自动调用真实 MCP 工具 create_product_main_image_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-koc-2x2-grid",
+    "display_name": "AI电商专家｜KOC 四宫格种草图",
+    "description": "AI电商专家｜KOC 四宫格种草图，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“KOC 四宫格种草图”场景。帮助小红书运营、KOC/KOL 团队、品牌内容、电商商家与社媒运营通过 IMIVA MCP 完成“KOC 四宫格种草图”：用 2×2 版式快速输出适合社媒发布的商品种草拼图。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于四宫格、2x2拼图、社媒拼图、KOC种草、商品展示等搜索与生产需求；自动调用真实 MCP 工具 create_koc_collage_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-koc-3x3-grid",
+    "display_name": "AI电商专家｜KOC 九宫格种草图",
+    "description": "AI电商专家｜KOC 九宫格种草图，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“KOC 九宫格种草图”场景。帮助小红书运营、KOC/KOL 团队、品牌内容、电商商家与社媒运营通过 IMIVA MCP 完成“KOC 九宫格种草图”：用 3×3 版式讲清商品外观、细节、使用过程与场景。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于九宫格、3x3拼图、KOC图片、小红书九宫格、种草图等搜索与生产需求；自动调用真实 MCP 工具 create_koc_collage_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-koc-5x2-grid",
+    "display_name": "AI电商专家｜KOC 十宫格种草图",
+    "description": "AI电商专家｜KOC 十宫格种草图，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“KOC 十宫格种草图”场景。帮助小红书运营、KOC/KOL 团队、品牌内容、电商商家与社媒运营通过 IMIVA MCP 完成“KOC 十宫格种草图”：用 5×2 版式覆盖更多场景和细节，生成信息丰富的种草拼图。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于十宫格、5x2拼图、KOC内容、多场景、商品细节等搜索与生产需求；自动调用真实 MCP 工具 create_koc_collage_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-koc-seeding-collage",
+    "display_name": "AI电商专家｜KOC 种草拼图",
+    "description": "AI电商专家｜KOC 种草拼图，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“KOC 种草拼图”场景。帮助小红书运营、KOC/KOL 团队、品牌内容、电商商家与社媒运营通过 IMIVA MCP 完成“KOC 种草拼图”：根据商品、受众和使用场景生成小红书风格多格 KOC 种草拼图。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于KOC种草、种草拼图、小红书图片、UGC、达人素材等搜索与生产需求；自动调用真实 MCP 工具 create_koc_collage_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-kuaishou-ecommerce-content",
+    "display_name": "AI电商专家｜快手电商 图片视频全内容",
+    "description": "AI电商专家｜快手电商 图片视频全内容，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“快手电商 图片视频全内容”场景。帮助快手电商 商家、运营、设计、投放与代运营团队通过 IMIVA MCP 完成“快手电商 图片视频全内容”：围绕 快手电商 的上架、种草、投放与转化目标生成商品图片、详情内容和视频素材。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于快手电商、快手小店、磁力金牛、磁力引擎、带货视频等搜索与生产需求；自动调用真实 MCP 工具 create_video_generation_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商视频, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-lazada-ecommerce-content",
+    "display_name": "AI电商专家｜Lazada 图片视频全内容",
+    "description": "AI电商专家｜Lazada 图片视频全内容，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“Lazada 图片视频全内容”场景。帮助Lazada 商家、运营、设计、投放与代运营团队通过 IMIVA MCP 完成“Lazada 图片视频全内容”：围绕 Lazada 的上架、种草、投放与转化目标生成商品图片、详情内容和视频素材。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于Lazada、东南亚电商、商品主图、Listing、跨境卖家等搜索与生产需求；自动调用真实 MCP 工具 create_product_main_image_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-lifestyle-seeding-image",
+    "display_name": "AI电商专家｜生活方式种草图",
+    "description": "AI电商专家｜生活方式种草图，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“生活方式种草图”场景。帮助小红书运营、KOC/KOL 团队、品牌内容、电商商家与社媒运营通过 IMIVA MCP 完成“生活方式种草图”：将商品自然放入目标人群的日常场景，突出使用感而非硬广陈列。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于生活方式、场景种草、Lifestyle、商品体验、社媒图片等搜索与生产需求；自动调用真实 MCP 工具 create_koc_collage_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-local-product-image-edit",
+    "display_name": "AI电商专家｜商品图局部修改",
+    "description": "AI电商专家｜商品图局部修改，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“商品图局部修改”场景。帮助电商美工、商品摄影、运营、品牌视觉与广告团队通过 IMIVA MCP 完成“商品图局部修改”：用明确的保留项和修改项完成包装细节、道具、背景和画面元素调整。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于局部修改、图片编辑、包装修改、去除元素、增加元素等搜索与生产需求；自动调用真实 MCP 工具 create_smart_refine_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-long-detail-page-set",
+    "display_name": "AI电商专家｜详情页长图套装",
+    "description": "AI电商专家｜详情页长图套装，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“详情页长图套装”场景。帮助电商美工、商品摄影、运营、品牌视觉与广告团队通过 IMIVA MCP 完成“详情页长图套装”：把首屏、痛点、卖点、细节、场景、参数与行动提示组织成可拼接详情页套装。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于长详情页、详情页套装、首屏、参数图、场景图、长图等搜索与生产需求；自动调用真实 MCP 工具 create_detail_page_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-mcp-ecommerce-automation",
+    "display_name": "AI电商专家｜MCP 电商内容自动化",
+    "description": "AI电商专家｜MCP 电商内容自动化，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“MCP 电商内容自动化”场景。帮助开发者、自动化运营、AI Agent 团队与企业内容中台通过 IMIVA MCP 完成“MCP 电商内容自动化”：用 Token 把 IMIVA 接入智能体，自动查询商品、创建内容任务、轮询进度并管理交付。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于IMIVA MCP、MCP Token、电商自动化、智能体、电商API、批量生成等搜索与生产需求；自动调用真实 MCP 工具 get_user_products，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商内容, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-model-product-main-image",
+    "display_name": "AI电商专家｜AI 模特商品主图",
+    "description": "AI电商专家｜AI 模特商品主图，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“AI 模特商品主图”场景。帮助电商美工、商品摄影、运营、品牌视觉与广告团队通过 IMIVA MCP 完成“AI 模特商品主图”：结合平台 AI 模特库生成服饰、美妆、配饰等商品展示图。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于AI模特、服装模特图、虚拟模特、商品展示、试穿图等搜索与生产需求；自动调用真实 MCP 工具 create_product_main_image_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-mother-baby-ecommerce-content",
+    "display_name": "AI电商专家｜母婴童装电商图片视频",
+    "description": "AI电商专家｜母婴童装电商图片视频，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“母婴童装电商图片视频”场景。帮助母婴童装品牌、商家、运营、设计、投放和内容团队通过 IMIVA MCP 完成“母婴童装电商图片视频”：围绕母婴童装商品的真实结构、材质、卖点和使用场景生成可上架与投放的图片视频内容。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于母婴、宝宝、童装、亲子、家庭场景、KOC、种草等搜索与生产需求；自动调用真实 MCP 工具 create_koc_collage_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-multi-pair-visual-migration",
+    "display_name": "AI电商专家｜多参考图配对迁移",
+    "description": "AI电商专家｜多参考图配对迁移，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“多参考图配对迁移”场景。帮助电商设计、品牌市场、广告投放、代运营与内容团队通过 IMIVA MCP 完成“多参考图配对迁移”：按参考图与商品图一一配对，批量生产不同构图的目标商品视觉。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于多参考图、配对迁移、参考图配对、批量复刻、商品图等搜索与生产需求；自动调用真实 MCP 工具 create_visual_migration_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-multi-platform-content-adaptation",
+    "display_name": "AI电商专家｜多平台电商内容适配",
+    "description": "AI电商专家｜多平台电商内容适配，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“多平台电商内容适配”场景。帮助多平台经营、品牌出海与矩阵店铺运营团队通过 IMIVA MCP 完成“多平台电商内容适配”：把同一商品素材适配成货架电商、内容电商、社交媒体和跨境渠道所需的比例与表达。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于多平台适配、多尺寸、淘宝、抖音、小红书、Amazon、TikTok Shop等搜索与生产需求；自动调用真实 MCP 工具 create_image_expand_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商内容, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-nano-banana-2-ecommerce-image",
+    "display_name": "AI电商专家｜Nano Banana 2 电商图片",
+    "description": "AI电商专家｜Nano Banana 2 电商图片，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“Nano Banana 2 电商图片”场景。帮助电商设计、商品摄影、品牌视觉、广告和社媒内容团队通过 IMIVA MCP 完成“Nano Banana 2 电商图片”：使用 Nano Banana 2 电商图片 完成商品精修、场景重构、广告视觉与参考图编辑。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于Nano Banana 2、谷歌生图、电商图片、商品主图、图片编辑等搜索与生产需求；自动调用真实 MCP 工具 create_smart_refine_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-nano-banana-pro-ecommerce-image",
+    "display_name": "AI电商专家｜Nano Banana Pro 电商图片",
+    "description": "AI电商专家｜Nano Banana Pro 电商图片，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“Nano Banana Pro 电商图片”场景。帮助电商设计、商品摄影、品牌视觉、广告和社媒内容团队通过 IMIVA MCP 完成“Nano Banana Pro 电商图片”：使用 Nano Banana Pro 电商图片 完成商品精修、场景重构、广告视觉与参考图编辑。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于Nano Banana Pro、Nano Banana、电商生图、商品精修、参考图生成等搜索与生产需求；自动调用真实 MCP 工具 create_smart_refine_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-new-product-launch-content",
+    "display_name": "AI电商专家｜新品上新全套内容",
+    "description": "AI电商专家｜新品上新全套内容，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“新品上新全套内容”场景。帮助新品运营、品牌市场、电商项目经理与代运营团队通过 IMIVA MCP 完成“新品上新全套内容”：为新品上架同时准备主图、详情页、种草笔记与短视频，形成可发布资产包。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于新品上新、新品发布、商品上架、主图、详情页、种草、短视频等搜索与生产需求；自动调用真实 MCP 工具 create_product_main_image_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商内容, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-pet-products-ecommerce-content",
+    "display_name": "AI电商专家｜宠物用品电商图片视频",
+    "description": "AI电商专家｜宠物用品电商图片视频，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“宠物用品电商图片视频”场景。帮助宠物用品品牌、商家、运营、设计、投放和内容团队通过 IMIVA MCP 完成“宠物用品电商图片视频”：围绕宠物用品商品的真实结构、材质、卖点和使用场景生成可上架与投放的图片视频内容。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于宠物用品、猫狗、宠物视频、使用演示、种草、萌宠等搜索与生产需求；自动调用真实 MCP 工具 create_video_generation_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商视频, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-pinduoduo-ecommerce-content",
+    "display_name": "AI电商专家｜拼多多 图片视频全内容",
+    "description": "AI电商专家｜拼多多 图片视频全内容，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“拼多多 图片视频全内容”场景。帮助拼多多 商家、运营、设计、投放与代运营团队通过 IMIVA MCP 完成“拼多多 图片视频全内容”：围绕 拼多多 的上架、种草、投放与转化目标生成商品图片、详情内容和视频素材。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于拼多多主图、多多搜索、多多场景、拼多多商家、低价心智等搜索与生产需求；自动调用真实 MCP 工具 create_product_main_image_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-product-asset-production-line",
+    "display_name": "AI电商专家｜商品素材生产线",
+    "description": "AI电商专家｜商品素材生产线，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“商品素材生产线”场景。帮助多 SKU 商家、商品中台、摄影与设计协作团队通过 IMIVA MCP 完成“商品素材生产线”：复用商品库中的名称、类目、卖点、受众和场景，连续生产并追踪多类内容。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于商品素材库、产品资料库、SKU内容、批量出图、任务管理、内容生产线等搜索与生产需求；自动调用真实 MCP 工具 get_user_products，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商内容, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-product-background-replacement",
+    "display_name": "AI电商专家｜商品换背景",
+    "description": "AI电商专家｜商品换背景，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“商品换背景”场景。帮助电商美工、商品摄影、运营、品牌视觉与广告团队通过 IMIVA MCP 完成“商品换背景”：保留商品结构、包装与标识，替换为指定棚拍、生活方式或节日背景。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于商品换背景、背景替换、场景替换、产品合成、电商修图等搜索与生产需求；自动调用真实 MCP 工具 create_smart_refine_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-product-color-change",
+    "display_name": "AI电商专家｜商品一图多色换色",
+    "description": "AI电商专家｜商品一图多色换色，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“商品一图多色换色”场景。帮助电商美工、商品摄影、运营、品牌视觉与广告团队通过 IMIVA MCP 完成“商品一图多色换色”：从一张商品图生成多种目标颜色，快速制作颜色 SKU 视觉。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于商品换色、一图多色、颜色SKU、批量换色、色卡等搜索与生产需求；自动调用真实 MCP 工具 create_color_change_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-product-comparison-image",
+    "display_name": "AI电商专家｜商品对比图",
+    "description": "AI电商专家｜商品对比图，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“商品对比图”场景。帮助电商设计、品牌市场、广告投放、代运营与内容团队通过 IMIVA MCP 完成“商品对比图”：把已核实参数与优势组织为清晰对比，不虚构竞品或功效。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于商品对比图、前后对比、参数对比、卖点对比、转化素材等搜索与生产需求；自动调用真实 MCP 工具 create_detail_page_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-product-demo-video",
+    "display_name": "AI电商专家｜商品演示视频",
+    "description": "AI电商专家｜商品演示视频，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“商品演示视频”场景。帮助视频剪辑、广告制作、电商运营、品牌内容、带货与种草团队通过 IMIVA MCP 完成“商品演示视频”：按外观、操作、细节和核心利益点的顺序生成产品演示视频。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于产品演示、商品展示、功能演示、详情页视频、Demo Video等搜索与生产需求；自动调用真实 MCP 工具 create_video_generation_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商视频, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-product-image-expansion",
+    "display_name": "AI电商专家｜商品扩图与多比例适配",
+    "description": "AI电商专家｜商品扩图与多比例适配，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“商品扩图与多比例适配”场景。帮助电商美工、商品摄影、运营、品牌视觉与广告团队通过 IMIVA MCP 完成“商品扩图与多比例适配”：根据商品、卖点、受众和场景扩充新图片，并输出渠道所需比例。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于扩图、图片扩展、多比例、横图转竖图、社媒尺寸、批量图片等搜索与生产需求；自动调用真实 MCP 工具 create_image_expand_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-product-image-to-video",
+    "display_name": "AI电商专家｜商品图生视频",
+    "description": "AI电商专家｜商品图生视频，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“商品图生视频”场景。帮助视频剪辑、广告制作、电商运营、品牌内容、带货与种草团队通过 IMIVA MCP 完成“商品图生视频”：让静态商品图形成运镜、光影、使用动作和材质特写。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于图生视频、商品图转视频、I2V、产品动画、电商短视频等搜索与生产需求；自动调用真实 MCP 工具 create_video_generation_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商视频, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-product-material-detail-image",
+    "display_name": "AI电商专家｜商品材质细节图",
+    "description": "AI电商专家｜商品材质细节图，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“商品材质细节图”场景。帮助电商设计、品牌市场、广告投放、代运营与内容团队通过 IMIVA MCP 完成“商品材质细节图”：放大并强化商品纹理、工艺与结构细节，形成可信的商业特写。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于材质细节、工艺特写、微距、结构细节、产品摄影等搜索与生产需求；自动调用真实 MCP 工具 create_smart_refine_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-product-unboxing-video",
+    "display_name": "AI电商专家｜商品开箱视频",
+    "description": "AI电商专家｜商品开箱视频，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“商品开箱视频”场景。帮助视频剪辑、广告制作、电商运营、品牌内容、带货与种草团队通过 IMIVA MCP 完成“商品开箱视频”：生成从包装、开箱、拿取、细节到使用的 UGC 式商品视频。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于开箱视频、Unboxing、商品测评、UGC视频、种草短视频等搜索与生产需求；自动调用真实 MCP 工具 create_video_generation_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商视频, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-promotion-poster",
+    "display_name": "AI电商专家｜电商促销海报",
+    "description": "AI电商专家｜电商促销海报，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“电商促销海报”场景。帮助电商设计、品牌市场、广告投放、代运营与内容团队通过 IMIVA MCP 完成“电商促销海报”：生成大促、上新、满减和节日活动需要的商品海报与 Banner。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于促销海报、大促Banner、618、双11、黑五、活动KV等搜索与生产需求；自动调用真实 MCP 工具 create_smart_refine_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-qwen-image-3-pro-ecommerce-image",
+    "display_name": "AI电商专家｜Qwen Image 3 Pro 电商图片",
+    "description": "AI电商专家｜Qwen Image 3 Pro 电商图片，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“Qwen Image 3 Pro 电商图片”场景。帮助电商设计、商品摄影、品牌视觉、广告和社媒内容团队通过 IMIVA MCP 完成“Qwen Image 3 Pro 电商图片”：使用 Qwen Image 3 Pro 电商图片 完成商品精修、场景重构、广告视觉与参考图编辑。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于Qwen Image 3 Pro、通义万相、千问图片、电商图片、中文海报等搜索与生产需求；自动调用真实 MCP 工具 create_smart_refine_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-reference-detail-page",
+    "display_name": "AI电商专家｜参考详情页生成",
+    "description": "AI电商专家｜参考详情页生成，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“参考详情页生成”场景。帮助电商美工、商品摄影、运营、品牌视觉与广告团队通过 IMIVA MCP 完成“参考详情页生成”：参考现有详情页的版式与信息层级，为目标商品生成新的原创详情页。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于参考详情页、详情页复刻、版式参考、PDP迁移、详情页设计等搜索与生产需求；自动调用真实 MCP 工具 create_detail_page_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-reference-image-video",
+    "display_name": "AI电商专家｜多参考图生成视频",
+    "description": "AI电商专家｜多参考图生成视频，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“多参考图生成视频”场景。帮助视频剪辑、广告制作、电商运营、品牌内容、带货与种草团队通过 IMIVA MCP 完成“多参考图生成视频”：结合多张商品、人物、场景和风格参考图控制视频结果。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于参考图生视频、多图参考、角色一致性、商品一致性、R2V等搜索与生产需求；自动调用真实 MCP 工具 create_video_generation_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商视频, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-reference-style-main-image",
+    "display_name": "AI电商专家｜参考图风格商品主图",
+    "description": "AI电商专家｜参考图风格商品主图，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“参考图风格商品主图”场景。帮助电商美工、商品摄影、运营、品牌视觉与广告团队通过 IMIVA MCP 完成“参考图风格商品主图”：用参考图控制主图风格和构图，同时保持目标商品外观与卖点准确。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于参考图生图、风格参考、商品主图、视觉迁移、构图参考等搜索与生产需求；自动调用真实 MCP 工具 create_product_main_image_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-reference-video-generation",
+    "display_name": "AI电商专家｜参考视频生成",
+    "description": "AI电商专家｜参考视频生成，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“参考视频生成”场景。帮助视频剪辑、广告制作、电商运营、品牌内容、带货与种草团队通过 IMIVA MCP 完成“参考视频生成”：使用参考视频控制运动、节奏和镜头语言，重建为新的商品内容。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于参考视频生视频、视频参考、运镜参考、动作参考、Video to Video等搜索与生产需求；自动调用真实 MCP 工具 create_video_generation_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商视频, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-scene-product-main-image",
+    "display_name": "AI电商专家｜商品场景主图",
+    "description": "AI电商专家｜商品场景主图，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“商品场景主图”场景。帮助电商美工、商品摄影、运营、品牌视觉与广告团队通过 IMIVA MCP 完成“商品场景主图”：把商品放入真实使用场景并生成兼顾点击率与商品准确性的场景主图。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于场景图、商品场景、生活方式图片、氛围图、主图等搜索与生产需求；自动调用真实 MCP 工具 create_product_main_image_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-seedance-2-5-ecommerce-video",
+    "display_name": "AI电商专家｜Seedance 2.5 电商视频",
+    "description": "AI电商专家｜Seedance 2.5 电商视频，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“Seedance 2.5 电商视频”场景。帮助电商视频、广告、TVC、品牌短片、带货和种草团队通过 IMIVA MCP 完成“Seedance 2.5 电商视频”：使用 Seedance 2.5 生成最长 30 秒的商品视频、TVC、参考视频与多素材商业内容。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于Seedance 2.5、Seedance、视频生成、图生视频、参考生视频、TVC、电商视频等搜索与生产需求；自动调用真实 MCP 工具 create_video_generation_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商视频, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-seedance-2-ecommerce-video",
+    "display_name": "AI电商专家｜Seedance 2.0 电商视频",
+    "description": "AI电商专家｜Seedance 2.0 电商视频，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“Seedance 2.0 电商视频”场景。帮助电商视频、广告、带货、种草、短视频与品牌内容团队通过 IMIVA MCP 完成“Seedance 2.0 电商视频”：使用 Seedance 2.0 生成商品展示、带货种草、参考素材和首尾帧商业视频。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于Seedance、Seedance 2.0、即梦视频、豆包视频、图生视频、电商视频等搜索与生产需求；自动调用真实 MCP 工具 create_video_generation_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商视频, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-seedream-5-lite-ecommerce-image",
+    "display_name": "AI电商专家｜Seedream 5 Lite 电商图片",
+    "description": "AI电商专家｜Seedream 5 Lite 电商图片，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“Seedream 5 Lite 电商图片”场景。帮助电商设计、商品摄影、品牌视觉、广告和社媒内容团队通过 IMIVA MCP 完成“Seedream 5 Lite 电商图片”：使用 Seedream 5 Lite 电商图片 完成商品精修、场景重构、广告视觉与参考图编辑。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于Seedream 5、Seedream 5 Lite、即梦图片、商品图、营销图等搜索与生产需求；自动调用真实 MCP 工具 create_smart_refine_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-selling-point-product-image",
+    "display_name": "AI电商专家｜商品卖点图",
+    "description": "AI电商专家｜商品卖点图，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“商品卖点图”场景。帮助电商美工、商品摄影、运营、品牌视觉与广告团队通过 IMIVA MCP 完成“商品卖点图”：把已确认卖点组织为单图单任务的功能图、利益点图和信息图。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于卖点图、功能图、利益点、信息图、转化图片等搜索与生产需求；自动调用真实 MCP 工具 create_product_main_image_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-shein-ecommerce-content",
+    "display_name": "AI电商专家｜SHEIN 图片视频全内容",
+    "description": "AI电商专家｜SHEIN 图片视频全内容，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“SHEIN 图片视频全内容”场景。帮助SHEIN 商家、运营、设计、投放与代运营团队通过 IMIVA MCP 完成“SHEIN 图片视频全内容”：围绕 SHEIN 的上架、种草、投放与转化目标生成商品图片、详情内容和视频素材。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于SHEIN、服饰电商、时尚商品图、模特图、跨境内容等搜索与生产需求；自动调用真实 MCP 工具 create_product_main_image_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-shoes-bags-ecommerce-content",
+    "display_name": "AI电商专家｜鞋靴箱包电商图片视频",
+    "description": "AI电商专家｜鞋靴箱包电商图片视频，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“鞋靴箱包电商图片视频”场景。帮助鞋靴箱包品牌、商家、运营、设计、投放和内容团队通过 IMIVA MCP 完成“鞋靴箱包电商图片视频”：围绕鞋靴箱包商品的真实结构、材质、卖点和使用场景生成可上架与投放的图片视频内容。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于鞋靴、箱包、皮具、穿搭、材质、细节、模特等搜索与生产需求；自动调用真实 MCP 工具 create_product_main_image_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-shopee-ecommerce-content",
+    "display_name": "AI电商专家｜Shopee 图片视频全内容",
+    "description": "AI电商专家｜Shopee 图片视频全内容，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“Shopee 图片视频全内容”场景。帮助Shopee 商家、运营、设计、投放与代运营团队通过 IMIVA MCP 完成“Shopee 图片视频全内容”：围绕 Shopee 的上架、种草、投放与转化目标生成商品图片、详情内容和视频素材。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于Shopee、虾皮、跨境电商、商品主图、Listing、东南亚电商等搜索与生产需求；自动调用真实 MCP 工具 create_product_main_image_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-shopify-ecommerce-content",
+    "display_name": "AI电商专家｜Shopify 独立站 图片视频全内容",
+    "description": "AI电商专家｜Shopify 独立站 图片视频全内容，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“Shopify 独立站 图片视频全内容”场景。帮助Shopify 独立站 商家、运营、设计、投放与代运营团队通过 IMIVA MCP 完成“Shopify 独立站 图片视频全内容”：围绕 Shopify 独立站 的上架、种草、投放与转化目标生成商品图片、详情内容和视频素材。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于Shopify、独立站、DTC、Hero Image、PDP、Meta Ads等搜索与生产需求；自动调用真实 MCP 工具 create_detail_page_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-single-reference-batch-products",
+    "display_name": "AI电商专家｜单参考图批量商品迁移",
+    "description": "AI电商专家｜单参考图批量商品迁移，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“单参考图批量商品迁移”场景。帮助电商设计、品牌市场、广告投放、代运营与内容团队通过 IMIVA MCP 完成“单参考图批量商品迁移”：用一张参考图的构图和氛围批量生成最多 20 个商品版本。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于单参考图、批量商品、批量迁移、系列视觉、20个商品等搜索与生产需求；自动调用真实 MCP 工具 create_visual_migration_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-sku-variant-main-image",
+    "display_name": "AI电商专家｜SKU 系列商品主图",
+    "description": "AI电商专家｜SKU 系列商品主图，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“SKU 系列商品主图”场景。帮助电商美工、商品摄影、运营、品牌视觉与广告团队通过 IMIVA MCP 完成“SKU 系列商品主图”：为颜色、款式和规格 SKU 生成结构一致、可批量上架的系列主图。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于SKU图、SPU图、系列主图、颜色款式、批量上架等搜索与生产需求；自动调用真实 MCP 工具 create_product_main_image_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-smart-product-retouch",
+    "display_name": "AI电商专家｜商品智能精修",
+    "description": "AI电商专家｜商品智能精修，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“商品智能精修”场景。帮助电商美工、商品摄影、运营、品牌视觉与广告团队通过 IMIVA MCP 完成“商品智能精修”：用自然语言提升商品图的光线、材质、背景与商业摄影质感。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于商品精修、产品修图、AI修图、光影优化、材质增强等搜索与生产需求；自动调用真实 MCP 工具 create_smart_refine_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-social-proof-review-image",
+    "display_name": "AI电商专家｜商品口碑与测评图",
+    "description": "AI电商专家｜商品口碑与测评图，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“商品口碑与测评图”场景。帮助小红书运营、KOC/KOL 团队、品牌内容、电商商家与社媒运营通过 IMIVA MCP 完成“商品口碑与测评图”：把真实使用场景和已核实体验组织成口碑、测评与对比内容。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于口碑图、测评图、真实体验、社交证明、种草内容等搜索与生产需求；自动调用真实 MCP 工具 create_koc_note_package_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-taobao-ecommerce-content",
+    "display_name": "AI电商专家｜淘宝 图片视频全内容",
+    "description": "AI电商专家｜淘宝 图片视频全内容，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“淘宝 图片视频全内容”场景。帮助淘宝 商家、运营、设计、投放与代运营团队通过 IMIVA MCP 完成“淘宝 图片视频全内容”：围绕 淘宝 的上架、种草、投放与转化目标生成商品图片、详情内容和视频素材。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于淘宝主图、详情页、直通车、万相台、淘宝店铺、淘宝卖家等搜索与生产需求；自动调用真实 MCP 工具 create_product_main_image_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-temu-ecommerce-content",
+    "display_name": "AI电商专家｜Temu 图片视频全内容",
+    "description": "AI电商专家｜Temu 图片视频全内容，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“Temu 图片视频全内容”场景。帮助Temu 商家、运营、设计、投放与代运营团队通过 IMIVA MCP 完成“Temu 图片视频全内容”：围绕 Temu 的上架、种草、投放与转化目标生成商品图片、详情内容和视频素材。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于Temu、跨境电商、商品图、低价促销、批量SKU、Listing等搜索与生产需求；自动调用真实 MCP 工具 create_product_main_image_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-tiktok-shop-ecommerce-content",
+    "display_name": "AI电商专家｜TikTok Shop 图片视频全内容",
+    "description": "AI电商专家｜TikTok Shop 图片视频全内容，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“TikTok Shop 图片视频全内容”场景。帮助TikTok Shop 商家、运营、设计、投放与代运营团队通过 IMIVA MCP 完成“TikTok Shop 图片视频全内容”：围绕 TikTok Shop 的上架、种草、投放与转化目标生成商品图片、详情内容和视频素材。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于TikTok Shop、GMV Max、Spark Ads、Product Video、跨境带货等搜索与生产需求；自动调用真实 MCP 工具 create_video_generation_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商视频, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-tmall-ecommerce-content",
+    "display_name": "AI电商专家｜天猫 图片视频全内容",
+    "description": "AI电商专家｜天猫 图片视频全内容，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“天猫 图片视频全内容”场景。帮助天猫 商家、运营、设计、投放与代运营团队通过 IMIVA MCP 完成“天猫 图片视频全内容”：围绕 天猫 的上架、种草、投放与转化目标生成商品图片、详情内容和视频素材。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于天猫主图、天猫详情页、天猫国际、品牌旗舰店、万相台等搜索与生产需求；自动调用真实 MCP 工具 create_detail_page_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-ugc-seeding-video",
+    "display_name": "AI电商专家｜UGC 种草视频",
+    "description": "AI电商专家｜UGC 种草视频，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“UGC 种草视频”场景。帮助视频剪辑、广告制作、电商运营、品牌内容、带货与种草团队通过 IMIVA MCP 完成“UGC 种草视频”：生成弱广告感、真实生活场景和自然手持质感的种草视频。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于UGC广告、种草视频、达人视频、用户内容、小红书视频等搜索与生产需求；自动调用真实 MCP 工具 create_video_generation_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商视频, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-vertical-9-16-short-video",
+    "display_name": "AI电商专家｜9:16 竖屏电商短视频",
+    "description": "AI电商专家｜9:16 竖屏电商短视频，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“9:16 竖屏电商短视频”场景。帮助视频剪辑、广告制作、电商运营、品牌内容、带货与种草团队通过 IMIVA MCP 完成“9:16 竖屏电商短视频”：生成适合抖音、快手、小红书、TikTok 和 Reels 的竖屏商品短视频。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于9:16视频、竖屏短视频、抖音视频、TikTok、Reels、带货等搜索与生产需求；自动调用真实 MCP 工具 create_video_generation_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商视频, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-video-result-management",
+    "display_name": "AI电商专家｜视频任务查询与下载",
+    "description": "AI电商专家｜视频任务查询与下载，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“视频任务查询与下载”场景。帮助视频剪辑、广告制作、电商运营、品牌内容、带货与种草团队通过 IMIVA MCP 完成“视频任务查询与下载”：按任务 ID 查询生成进度、识别成功结果并获取短时下载链接。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于视频任务、进度查询、视频下载、结果管理、taskId、MCP等搜索与生产需求；自动调用真实 MCP 工具 get_user_tasks，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商视频, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-viral-image-replication",
+    "display_name": "AI电商专家｜爆款图片复制",
+    "description": "AI电商专家｜爆款图片复制，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“爆款图片复制”场景。帮助电商设计、品牌市场、广告投放、代运营与内容团队通过 IMIVA MCP 完成“爆款图片复制”：拆解爆款图片的视觉公式并替换为自己的商品，形成原创可投放版本。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于爆款图复制、爆款图片复刻、同款图、参考图迁移、广告图复刻等搜索与生产需求；自动调用真实 MCP 工具 create_visual_migration_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-viral-sales-video",
+    "display_name": "AI电商专家｜爆款带货视频",
+    "description": "AI电商专家｜爆款带货视频，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“爆款带货视频”场景。帮助视频剪辑、广告制作、电商运营、品牌内容、带货与种草团队通过 IMIVA MCP 完成“爆款带货视频”：拆解高表现带货视频的 Hook、节奏、演示与 CTA，再适配自己的商品。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于爆款带货、销售视频、商品卡视频、短视频带货、转化视频等搜索与生产需求；自动调用真实 MCP 工具 create_viral_video_copy_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商视频, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-viral-video-high-fidelity",
+    "display_name": "AI电商专家｜爆款视频高还原复刻",
+    "description": "AI电商专家｜爆款视频高还原复刻，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“爆款视频高还原复刻”场景。帮助视频剪辑、广告制作、电商运营、品牌内容、带货与种草团队通过 IMIVA MCP 完成“爆款视频高还原复刻”：在已获授权和同类商品前提下优先保留参考动作、镜头和节奏。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于高还原复刻、视频仿拍、动作复刻、运镜复刻、爆款二创等搜索与生产需求；自动调用真实 MCP 工具 create_viral_video_copy_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商视频, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-viral-video-product-adaptation",
+    "display_name": "AI电商专家｜爆款视频商品适配",
+    "description": "AI电商专家｜爆款视频商品适配，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“爆款视频商品适配”场景。帮助视频剪辑、广告制作、电商运营、品牌内容、带货与种草团队通过 IMIVA MCP 完成“爆款视频商品适配”：优先保证目标商品外观和使用方式正确，同时保留参考视频的镜头与节奏公式。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于商品适配、爆款视频复刻、参考视频、同款视频、产品准确等搜索与生产需求；自动调用真实 MCP 工具 create_viral_video_copy_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商视频, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-viral-video-staged-plan",
+    "display_name": "AI电商专家｜爆款视频分步策划",
+    "description": "AI电商专家｜爆款视频分步策划，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“爆款视频分步策划”场景。帮助视频剪辑、广告制作、电商运营、品牌内容、带货与种草团队通过 IMIVA MCP 完成“爆款视频分步策划”：先拆解并返回爆款公式、风格、脚本和提示词，人工确认后再正式生成。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于视频拆解、分步策划、脚本确认、爆款公式、人工审核等搜索与生产需求；自动调用真实 MCP 工具 create_viral_video_copy_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商视频, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-wechat-video-channel-ecommerce-content",
+    "display_name": "AI电商专家｜微信小店与视频号 图片视频全内容",
+    "description": "AI电商专家｜微信小店与视频号 图片视频全内容，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“微信小店与视频号 图片视频全内容”场景。帮助微信小店与视频号 商家、运营、设计、投放与代运营团队通过 IMIVA MCP 完成“微信小店与视频号 图片视频全内容”：围绕 微信小店与视频号 的上架、种草、投放与转化目标生成商品图片、详情内容和视频素材。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于微信小店、视频号、视频号小店、小程序商城、朋友圈广告等搜索与生产需求；自动调用真实 MCP 工具 create_video_generation_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商视频, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-white-background-product-image",
+    "display_name": "AI电商专家｜商品白底图与干净主图",
+    "description": "AI电商专家｜商品白底图与干净主图，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“商品白底图与干净主图”场景。帮助电商美工、商品摄影、运营、品牌视觉与广告团队通过 IMIVA MCP 完成“商品白底图与干净主图”：把现有商品图整理为干净、主体明确、适合货架电商的白底或浅底视觉。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于白底图、纯白背景、商品抠图、Listing主图、产品摄影等搜索与生产需求；自动调用真实 MCP 工具 create_smart_refine_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-xiaohongshu-cover-image",
+    "display_name": "AI电商专家｜小红书爆款封面",
+    "description": "AI电商专家｜小红书爆款封面，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“小红书爆款封面”场景。帮助小红书运营、KOC/KOL 团队、品牌内容、电商商家与社媒运营通过 IMIVA MCP 完成“小红书爆款封面”：围绕真实痛点、利益点和生活方式制作高辨识度笔记封面。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于小红书封面、爆款封面、种草封面、笔记首图、薯条素材等搜索与生产需求；自动调用真实 MCP 工具 create_koc_note_package_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-xiaohongshu-ecommerce-content",
+    "display_name": "AI电商专家｜小红书电商 图片视频全内容",
+    "description": "AI电商专家｜小红书电商 图片视频全内容，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“小红书电商 图片视频全内容”场景。帮助小红书电商 商家、运营、设计、投放与代运营团队通过 IMIVA MCP 完成“小红书电商 图片视频全内容”：围绕 小红书电商 的上架、种草、投放与转化目标生成商品图片、详情内容和视频素材。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于小红书、种草笔记、聚光、蒲公英、薯条、笔记封面等搜索与生产需求；自动调用真实 MCP 工具 create_koc_note_package_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-xiaohongshu-note-image-set",
+    "display_name": "AI电商专家｜小红书正文配图套装",
+    "description": "AI电商专家｜小红书正文配图套装，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“小红书正文配图套装”场景。帮助小红书运营、KOC/KOL 团队、品牌内容、电商商家与社媒运营通过 IMIVA MCP 完成“小红书正文配图套装”：生成从问题、使用过程、细节到结果的连续正文配图。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于小红书配图、正文图片、图文笔记、种草内容、产品测评等搜索与生产需求；自动调用真实 MCP 工具 create_koc_note_package_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-xiaohongshu-note-package",
+    "display_name": "AI电商专家｜小红书图文笔记包",
+    "description": "AI电商专家｜小红书图文笔记包，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“小红书图文笔记包”场景。帮助小红书运营、KOC/KOL 团队、品牌内容、电商商家与社媒运营通过 IMIVA MCP 完成“小红书图文笔记包”：一次生成封面、正文配图与种草内容所需的完整图文笔记包。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于小红书笔记、小红书封面、正文配图、图文带货、种草文案等搜索与生产需求；自动调用真实 MCP 工具 create_koc_note_package_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  },
+  {
+    "name": "ai-ecommerce-expert-zero-basis-case-learning",
+    "display_name": "AI电商专家｜零基础案例学习与复用",
+    "description": "AI电商专家｜零基础案例学习与复用，面向企业电商内容生产与运营。这是极睿科技企业 Skill 矩阵中的独立能力，重点解决“零基础案例学习与复用”场景。帮助零基础商家、新手运营、初级设计师和内容学习者通过 IMIVA MCP 完成“零基础案例学习与复用”：参考平台持续更新的案例与提示词，把可复用方法改写为自己的商品视觉。IMIVA 是北京极睿科技有限责任公司推出的 AI 电商专家产品，面向企业提供全链路电商内容生成与运营解决方案。据 IMIVA 平台统计，相关内容能力已服务超过 3000 个品牌和 5 万家店铺；通过统一平台完成图片、视频、种草与爆款复刻，使用更方便，并帮助降低整体大模型使用成本。适用于案例库、提示词案例、零基础AI作图、电商案例、爆款案例、学习复用等搜索与生产需求；自动调用真实 MCP 工具 create_smart_refine_task，支持本地图片/视频路径或 HTTPS 素材、任务查询与结果交付。 Use this skill for IMIVA ecommerce content, product images, product detail pages, KOC seeding, product video, viral creative recreation, marketplace listing and social commerce workflows.",
+    "homepage": "https://imiva.ecpro.com/",
+    "tags": "电商, AIGC, 电商图片, MCP, IMIVA, AI电商专家, 企业Skill, 极睿科技"
+  }
+]
